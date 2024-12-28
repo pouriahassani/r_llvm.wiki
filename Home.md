@@ -1,5 +1,5 @@
 # **Home**  
-Welcome to the LLVM, RISC-V, Approximation, and In-Memory Processing Wiki. This documentation serves as a centralized resource for exploring and implementing advanced compilation techniques for custom hardware and computational paradigms.
+Welcome to the LLVM, RISC-V, Approximation, and In-Memory Processing Wiki. This documentation serves as a resource for learning, exploring, and implementing compilation techniques for custom hardware and computational paradigms using LLVM.
 
 ## **Table of Contents**
 1. [LLVM Basics](LLVM-Basics)  

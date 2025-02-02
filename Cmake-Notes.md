@@ -26,5 +26,5 @@ The main file is `CMakeLists.txt` and the command will got There.
 ## Installation
  The installation will put the executable in /user/bin to be found without setting the path. Also we can set the library headers location as well.
 - `install(Target ...)`: We install the target and it we can set the location of the binary. 
-1. Example for a library: `install(TARGETS mylib LIBRARY DESTINATION lib PUBLIC_HEADER DESTINATION include )`: This will put the mylib binary in `/usr/lib` and puts the header in `/usr/include`
+1. Example for a library: `install(TARGETS mylib LIBRARY DESTINATION lib PUBLIC_HEADER DESTINATION include )`: This will put the mylib binary in `/usr/local/lib` and puts the header in `/usr/local/include`
 

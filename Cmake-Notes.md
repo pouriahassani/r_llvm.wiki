@@ -26,5 +26,11 @@ The main file is `CMakeLists.txt` and the command will got There.
 ## Installation
  The installation will put the executable in /user/bin to be found without setting the path. Also we can set the library headers location as well.
 - `install(Target ...)`: We install the target and it we can set the location of the binary. 
-1. Example for a library: `install(TARGETS mylib LIBRARY DESTINATION lib PUBLIC_HEADER DESTINATION include )`: This will put the mylib binary in `/usr/local/lib` and puts the header in `/usr/local/include`
+1. Example for a library: `install(TARGETS mylib LIBRARY DESTINATION lib PUBLIC_HEADER DESTINATION include )`: This will put the mylib binary in `/usr/local/lib` and puts the header in `/usr/local/include`. The `LIBRARY` is used for SHARED library. For static library use `ARCHIVE LIBRARY`
+
+***
+## Header files location
+ Define the header file location for the the targets
+- `target_include_directories(Target <type> locations)`: Tells cmake where to find the header file for the target `Target`. `type` can be `PUBLIC` or `PRIVATE`. `PUBLIC` is the header belongs to a library that needs to be link and `PRIVATE` if header files are only needed for the current target and are not going to be exposed to other targets.
+
 

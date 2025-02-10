@@ -16,3 +16,15 @@
 * No OS dependencies. Newlib works in bare-metal environments (like microcontrollers) without requiring an OS.
 * Implements software floating-point operations if the system lacks an FPU (floating-point unit).
 * Supports custom hardware-specific optimizations for embedded systems.
+
+## libgcc
+1. **Purpose:** libgcc (GNU Compiler Collection runtime library) is primarily a low-level runtime library that provides compiler support routines for operations that are difficult or impossible to handle directly with assembly instructions.
+1. **Key Functions:**
+* Provides support for various compiler-generated operations, including exception handling, stack unwinding, integer division, and more.
+* Implements low-level runtime functionality such as built-in functions (like __builtin_clz, __builtin_popcount), floating-point emulation (for systems without hardware FPU), and atomic operations.
+* Handles operations related to stack frames, function calls, and register saving/restoring
+
+> Note: GCC provides a low-level runtime library, @file{libgcc.a} or
+@file{libgcc_s.so.1} on some platforms.  GCC generates calls to
+routines in this library automatically, whenever it needs to perform
+some operation that is too complicated to emit inline code for.

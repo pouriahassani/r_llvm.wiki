@@ -1,3 +1,4 @@
+[Libreries](Libreries)
 ## glibc
 1. **Primary Audience**: General-purpose systems (i.e., desktop and server environments).
 1. **Supported Platforms**: Typically used on x86, x86_64, ARM, PowerPC, and other systems with a rich operating system (e.g., Linux).

@@ -1,2 +1,2 @@
 [**libraries**](libraries)  
-[**Installation**](Installation)
+[**riscv gnu Installation**](riscv gnu Installation)
